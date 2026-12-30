@@ -1,0 +1,3 @@
+direction,model,accuracy,macro_f1
+CK -> JAFFE,SVM_Linear,0.235,0.1707
+JAFFE -> CK,SVM_Linear,0.3678,0.2859

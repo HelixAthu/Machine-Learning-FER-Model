@@ -1,0 +1,4 @@
+feature_set,accuracy,macro_f1
+HOG_only,0.6446,0.5388
+LBP_only,0.2479,0.2192
+HOG_plus_LBP,0.6446,0.5388
